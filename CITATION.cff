@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite it and the accompanying manuscript."
+title: "Agent-Based Modeling of Communication Mismatch, Relational Dynamics, and Mediation in Cross-Cultural Negotiation (Research Code)"
+type: software
+authors:
+  - family-names: Kachkach
+    given-names: Islam
+    affiliation: Kyoto Sangyo University
+  - family-names: Salama
+    given-names: Shady
+    affiliation: Ritsumeikan University
+keywords:
+  - agent-based modeling
+  - cross-cultural negotiation
+  - communication mismatch
+  - mediation
+  - computational social science

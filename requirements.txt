@@ -1,0 +1,7 @@
+# Mesa version reported in the manuscript's secondary-outcome verification.
+mesa==2.4.0
+# Exact experimental versions of the other dependencies were not supplied.
+numpy
+pandas
+matplotlib
+seaborn

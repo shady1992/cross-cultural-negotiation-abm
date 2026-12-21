@@ -1,0 +1,894 @@
+{
+  "metadata": {
+    "branch": "final-mechanism-robustness",
+    "commit": "6cefb4d0b1118c12d1117937e6477b4ddea75234",
+    "model_blob_hash": "3687d5a960c1d4ad5d6074ad5385d02e21f4b5cb",
+    "n": 1000,
+    "seed_start": 46000000,
+    "seed_end": 46000999,
+    "communication_tolerance": 0.2,
+    "total_simulations": 16000,
+    "hc_harden_directness_multiplier": 0.175,
+    "lc_harden_directness_multiplier": 0.175
+  },
+  "conditions": {
+    "hardening_residual|equalized_0.175|mode=full|HC-LC|med=0": {
+      "analysis": "hardening_residual",
+      "setting": "equalized_0.175",
+      "profile_mode": "full",
+      "claimant_context": "HC",
+      "grantor_context": "LC",
+      "mediator": false,
+      "n": 1000,
+      "seed_range": [
+        46000000,
+        46000999
+      ],
+      "communication_tolerance": 0.2,
+      "outcomes": {
+        "agreement": 39,
+        "threshold_deadlock": 244,
+        "stochastic_withdraw": 717,
+        "timeout": 0
+      },
+      "rates": {
+        "agreement": 0.039,
+        "threshold_deadlock": 0.244,
+        "stochastic_withdraw": 0.717,
+        "timeout": 0.0
+      },
+      "rates_ci": {
+        "agreement": [
+          0.0287,
+          0.0529
+        ],
+        "threshold_deadlock": [
+          0.2184,
+          0.2716
+        ],
+        "stochastic_withdraw": [
+          0.6883,
+          0.744
+        ],
+        "timeout": [
+          0.0,
+          0.0038
+        ]
+      },
+      "mean_turns": 14.89,
+      "median_turns": 15.0,
+      "mean_final_gap": 10.27743,
+      "threshold_cause_by_role": {
+        "grantor": 120,
+        "claimant": 109,
+        "both": 15
+      },
+      "threshold_cause_by_context": {
+        "LC": 120,
+        "HC": 109,
+        "HC+LC": 15
+      },
+      "action_overrides": {},
+      "hc_harden_directness_multiplier": 0.175,
+      "lc_harden_directness_multiplier": 0.175
+    },
+    "hardening_residual|equalized_0.175|mode=full|HC-LC|med=1": {
+      "analysis": "hardening_residual",
+      "setting": "equalized_0.175",
+      "profile_mode": "full",
+      "claimant_context": "HC",
+      "grantor_context": "LC",
+      "mediator": true,
+      "n": 1000,
+      "seed_range": [
+        46000000,
+        46000999
+      ],
+      "communication_tolerance": 0.2,
+      "outcomes": {
+        "agreement": 97,
+        "threshold_deadlock": 0,
+        "stochastic_withdraw": 903,
+        "timeout": 0
+      },
+      "rates": {
+        "agreement": 0.097,
+        "threshold_deadlock": 0.0,
+        "stochastic_withdraw": 0.903,
+        "timeout": 0.0
+      },
+      "rates_ci": {
+        "agreement": [
+          0.0802,
+          0.1169
+        ],
+        "threshold_deadlock": [
+          0.0,
+          0.0038
+        ],
+        "stochastic_withdraw": [
+          0.8831,
+          0.9198
+        ],
+        "timeout": [
+          0.0,
+          0.0038
+        ]
+      },
+      "mean_turns": 18.279,
+      "median_turns": 16.0,
+      "mean_final_gap": 9.39151,
+      "threshold_cause_by_role": {},
+      "threshold_cause_by_context": {},
+      "action_overrides": {},
+      "hc_harden_directness_multiplier": 0.175,
+      "lc_harden_directness_multiplier": 0.175
+    },
+    "hardening_residual|equalized_0.175|mode=full|LC-HC|med=0": {
+      "analysis": "hardening_residual",
+      "setting": "equalized_0.175",
+      "profile_mode": "full",
+      "claimant_context": "LC",
+      "grantor_context": "HC",
+      "mediator": false,
+      "n": 1000,
+      "seed_range": [
+        46000000,
+        46000999
+      ],
+      "communication_tolerance": 0.2,
+      "outcomes": {
+        "agreement": 42,
+        "threshold_deadlock": 270,
+        "stochastic_withdraw": 688,
+        "timeout": 0
+      },
+      "rates": {
+        "agreement": 0.042,
+        "threshold_deadlock": 0.27,
+        "stochastic_withdraw": 0.688,
+        "timeout": 0.0
+      },
+      "rates_ci": {
+        "agreement": [
+          0.0312,
+          0.0563
+        ],
+        "threshold_deadlock": [
+          0.2434,
+          0.2984
+        ],
+        "stochastic_withdraw": [
+          0.6586,
+          0.716
+        ],
+        "timeout": [
+          0.0,
+          0.0038
+        ]
+      },
+      "mean_turns": 14.816,
+      "median_turns": 16.0,
+      "mean_final_gap": 10.18287,
+      "threshold_cause_by_role": {
+        "claimant": 135,
+        "grantor": 117,
+        "both": 18
+      },
+      "threshold_cause_by_context": {
+        "LC": 135,
+        "HC": 117,
+        "HC+LC": 18
+      },
+      "action_overrides": {},
+      "hc_harden_directness_multiplier": 0.175,
+      "lc_harden_directness_multiplier": 0.175
+    },
+    "hardening_residual|equalized_0.175|mode=full|LC-HC|med=1": {
+      "analysis": "hardening_residual",
+      "setting": "equalized_0.175",
+      "profile_mode": "full",
+      "claimant_context": "LC",
+      "grantor_context": "HC",
+      "mediator": true,
+      "n": 1000,
+      "seed_range": [
+        46000000,
+        46000999
+      ],
+      "communication_tolerance": 0.2,
+      "outcomes": {
+        "agreement": 116,
+        "threshold_deadlock": 0,
+        "stochastic_withdraw": 884,
+        "timeout": 0
+      },
+      "rates": {
+        "agreement": 0.116,
+        "threshold_deadlock": 0.0,
+        "stochastic_withdraw": 0.884,
+        "timeout": 0.0
+      },
+      "rates_ci": {
+        "agreement": [
+          0.0976,
+          0.1373
+        ],
+        "threshold_deadlock": [
+          0.0,
+          0.0038
+        ],
+        "stochastic_withdraw": [
+          0.8627,
+          0.9024
+        ],
+        "timeout": [
+          0.0,
+          0.0038
+        ]
+      },
+      "mean_turns": 18.146,
+      "median_turns": 16.0,
+      "mean_final_gap": 9.19654,
+      "threshold_cause_by_role": {},
+      "threshold_cause_by_context": {},
+      "action_overrides": {},
+      "hc_harden_directness_multiplier": 0.175,
+      "lc_harden_directness_multiplier": 0.175
+    },
+    "hardening_residual|equalized_0.175|mode=full|HC-HC|med=0": {
+      "analysis": "hardening_residual",
+      "setting": "equalized_0.175",
+      "profile_mode": "full",
+      "claimant_context": "HC",
+      "grantor_context": "HC",
+      "mediator": false,
+      "n": 1000,
+      "seed_range": [
+        46000000,
+        46000999
+      ],
+      "communication_tolerance": 0.2,
+      "outcomes": {
+        "agreement": 353,
+        "threshold_deadlock": 12,
+        "stochastic_withdraw": 635,
+        "timeout": 0
+      },
+      "rates": {
+        "agreement": 0.353,
+        "threshold_deadlock": 0.012,
+        "stochastic_withdraw": 0.635,
+        "timeout": 0.0
+      },
+      "rates_ci": {
+        "agreement": [
+          0.324,
+          0.3831
+        ],
+        "threshold_deadlock": [
+          0.0069,
+          0.0209
+        ],
+        "stochastic_withdraw": [
+          0.6047,
+          0.6643
+        ],
+        "timeout": [
+          0.0,
+          0.0038
+        ]
+      },
+      "mean_turns": 22.815,
+      "median_turns": 24.0,
+      "mean_final_gap": 7.58963,
+      "threshold_cause_by_role": {
+        "claimant": 4,
+        "both": 2,
+        "grantor": 6
+      },
+      "threshold_cause_by_context": {
+        "HC": 12
+      },
+      "action_overrides": {},
+      "hc_harden_directness_multiplier": 0.175,
+      "lc_harden_directness_multiplier": 0.175
+    },
+    "hardening_residual|equalized_0.175|mode=full|HC-HC|med=1": {
+      "analysis": "hardening_residual",
+      "setting": "equalized_0.175",
+      "profile_mode": "full",
+      "claimant_context": "HC",
+      "grantor_context": "HC",
+      "mediator": true,
+      "n": 1000,
+      "seed_range": [
+        46000000,
+        46000999
+      ],
+      "communication_tolerance": 0.2,
+      "outcomes": {
+        "agreement": 367,
+        "threshold_deadlock": 0,
+        "stochastic_withdraw": 633,
+        "timeout": 0
+      },
+      "rates": {
+        "agreement": 0.367,
+        "threshold_deadlock": 0.0,
+        "stochastic_withdraw": 0.633,
+        "timeout": 0.0
+      },
+      "rates_ci": {
+        "agreement": [
+          0.3377,
+          0.3973
+        ],
+        "threshold_deadlock": [
+          0.0,
+          0.0038
+        ],
+        "stochastic_withdraw": [
+          0.6027,
+          0.6623
+        ],
+        "timeout": [
+          0.0,
+          0.0038
+        ]
+      },
+      "mean_turns": 23.015,
+      "median_turns": 24.0,
+      "mean_final_gap": 7.51726,
+      "threshold_cause_by_role": {},
+      "threshold_cause_by_context": {},
+      "action_overrides": {},
+      "hc_harden_directness_multiplier": 0.175,
+      "lc_harden_directness_multiplier": 0.175
+    },
+    "hardening_residual|equalized_0.175|mode=full|LC-LC|med=0": {
+      "analysis": "hardening_residual",
+      "setting": "equalized_0.175",
+      "profile_mode": "full",
+      "claimant_context": "LC",
+      "grantor_context": "LC",
+      "mediator": false,
+      "n": 1000,
+      "seed_range": [
+        46000000,
+        46000999
+      ],
+      "communication_tolerance": 0.2,
+      "outcomes": {
+        "agreement": 757,
+        "threshold_deadlock": 0,
+        "stochastic_withdraw": 243,
+        "timeout": 0
+      },
+      "rates": {
+        "agreement": 0.757,
+        "threshold_deadlock": 0.0,
+        "stochastic_withdraw": 0.243,
+        "timeout": 0.0
+      },
+      "rates_ci": {
+        "agreement": [
+          0.7295,
+          0.7826
+        ],
+        "threshold_deadlock": [
+          0.0,
+          0.0038
+        ],
+        "stochastic_withdraw": [
+          0.2174,
+          0.2705
+        ],
+        "timeout": [
+          0.0,
+          0.0038
+        ]
+      },
+      "mean_turns": 13.337,
+      "median_turns": 14.0,
+      "mean_final_gap": 4.64831,
+      "threshold_cause_by_role": {},
+      "threshold_cause_by_context": {},
+      "action_overrides": {},
+      "hc_harden_directness_multiplier": 0.175,
+      "lc_harden_directness_multiplier": 0.175
+    },
+    "hardening_residual|equalized_0.175|mode=full|LC-LC|med=1": {
+      "analysis": "hardening_residual",
+      "setting": "equalized_0.175",
+      "profile_mode": "full",
+      "claimant_context": "LC",
+      "grantor_context": "LC",
+      "mediator": true,
+      "n": 1000,
+      "seed_range": [
+        46000000,
+        46000999
+      ],
+      "communication_tolerance": 0.2,
+      "outcomes": {
+        "agreement": 757,
+        "threshold_deadlock": 0,
+        "stochastic_withdraw": 243,
+        "timeout": 0
+      },
+      "rates": {
+        "agreement": 0.757,
+        "threshold_deadlock": 0.0,
+        "stochastic_withdraw": 0.243,
+        "timeout": 0.0
+      },
+      "rates_ci": {
+        "agreement": [
+          0.7295,
+          0.7826
+        ],
+        "threshold_deadlock": [
+          0.0,
+          0.0038
+        ],
+        "stochastic_withdraw": [
+          0.2174,
+          0.2705
+        ],
+        "timeout": [
+          0.0,
+          0.0038
+        ]
+      },
+      "mean_turns": 13.337,
+      "median_turns": 14.0,
+      "mean_final_gap": 4.6483,
+      "threshold_cause_by_role": {},
+      "threshold_cause_by_context": {},
+      "action_overrides": {},
+      "hc_harden_directness_multiplier": 0.175,
+      "lc_harden_directness_multiplier": 0.175
+    },
+    "hardening_residual|equalized_0.175|mode=communication_only|HC-LC|med=0": {
+      "analysis": "hardening_residual",
+      "setting": "equalized_0.175",
+      "profile_mode": "communication_only",
+      "claimant_context": "HC",
+      "grantor_context": "LC",
+      "mediator": false,
+      "n": 1000,
+      "seed_range": [
+        46000000,
+        46000999
+      ],
+      "communication_tolerance": 0.2,
+      "outcomes": {
+        "agreement": 77,
+        "threshold_deadlock": 244,
+        "stochastic_withdraw": 679,
+        "timeout": 0
+      },
+      "rates": {
+        "agreement": 0.077,
+        "threshold_deadlock": 0.244,
+        "stochastic_withdraw": 0.679,
+        "timeout": 0.0
+      },
+      "rates_ci": {
+        "agreement": [
+          0.062,
+          0.0952
+        ],
+        "threshold_deadlock": [
+          0.2184,
+          0.2716
+        ],
+        "stochastic_withdraw": [
+          0.6494,
+          0.7072
+        ],
+        "timeout": [
+          0.0,
+          0.0038
+        ]
+      },
+      "mean_turns": 17.796,
+      "median_turns": 19.0,
+      "mean_final_gap": 9.01022,
+      "threshold_cause_by_role": {
+        "grantor": 80,
+        "claimant": 145,
+        "both": 19
+      },
+      "threshold_cause_by_context": {
+        "LC": 80,
+        "HC": 145,
+        "HC+LC": 19
+      },
+      "action_overrides": {},
+      "hc_harden_directness_multiplier": 0.175,
+      "lc_harden_directness_multiplier": 0.175
+    },
+    "hardening_residual|equalized_0.175|mode=communication_only|HC-LC|med=1": {
+      "analysis": "hardening_residual",
+      "setting": "equalized_0.175",
+      "profile_mode": "communication_only",
+      "claimant_context": "HC",
+      "grantor_context": "LC",
+      "mediator": true,
+      "n": 1000,
+      "seed_range": [
+        46000000,
+        46000999
+      ],
+      "communication_tolerance": 0.2,
+      "outcomes": {
+        "agreement": 202,
+        "threshold_deadlock": 0,
+        "stochastic_withdraw": 798,
+        "timeout": 0
+      },
+      "rates": {
+        "agreement": 0.202,
+        "threshold_deadlock": 0.0,
+        "stochastic_withdraw": 0.798,
+        "timeout": 0.0
+      },
+      "rates_ci": {
+        "agreement": [
+          0.1783,
+          0.228
+        ],
+        "threshold_deadlock": [
+          0.0,
+          0.0038
+        ],
+        "stochastic_withdraw": [
+          0.772,
+          0.8217
+        ],
+        "timeout": [
+          0.0,
+          0.0038
+        ]
+      },
+      "mean_turns": 20.779,
+      "median_turns": 19.0,
+      "mean_final_gap": 8.00183,
+      "threshold_cause_by_role": {},
+      "threshold_cause_by_context": {},
+      "action_overrides": {},
+      "hc_harden_directness_multiplier": 0.175,
+      "lc_harden_directness_multiplier": 0.175
+    },
+    "hardening_residual|equalized_0.175|mode=communication_only|LC-HC|med=0": {
+      "analysis": "hardening_residual",
+      "setting": "equalized_0.175",
+      "profile_mode": "communication_only",
+      "claimant_context": "LC",
+      "grantor_context": "HC",
+      "mediator": false,
+      "n": 1000,
+      "seed_range": [
+        46000000,
+        46000999
+      ],
+      "communication_tolerance": 0.2,
+      "outcomes": {
+        "agreement": 72,
+        "threshold_deadlock": 236,
+        "stochastic_withdraw": 692,
+        "timeout": 0
+      },
+      "rates": {
+        "agreement": 0.072,
+        "threshold_deadlock": 0.236,
+        "stochastic_withdraw": 0.692,
+        "timeout": 0.0
+      },
+      "rates_ci": {
+        "agreement": [
+          0.0576,
+          0.0897
+        ],
+        "threshold_deadlock": [
+          0.2107,
+          0.2633
+        ],
+        "stochastic_withdraw": [
+          0.6627,
+          0.7198
+        ],
+        "timeout": [
+          0.0,
+          0.0038
+        ]
+      },
+      "mean_turns": 17.62,
+      "median_turns": 18.0,
+      "mean_final_gap": 9.12086,
+      "threshold_cause_by_role": {
+        "grantor": 137,
+        "claimant": 90,
+        "both": 9
+      },
+      "threshold_cause_by_context": {
+        "HC": 137,
+        "LC": 90,
+        "HC+LC": 9
+      },
+      "action_overrides": {},
+      "hc_harden_directness_multiplier": 0.175,
+      "lc_harden_directness_multiplier": 0.175
+    },
+    "hardening_residual|equalized_0.175|mode=communication_only|LC-HC|med=1": {
+      "analysis": "hardening_residual",
+      "setting": "equalized_0.175",
+      "profile_mode": "communication_only",
+      "claimant_context": "LC",
+      "grantor_context": "HC",
+      "mediator": true,
+      "n": 1000,
+      "seed_range": [
+        46000000,
+        46000999
+      ],
+      "communication_tolerance": 0.2,
+      "outcomes": {
+        "agreement": 216,
+        "threshold_deadlock": 0,
+        "stochastic_withdraw": 783,
+        "timeout": 1
+      },
+      "rates": {
+        "agreement": 0.216,
+        "threshold_deadlock": 0.0,
+        "stochastic_withdraw": 0.783,
+        "timeout": 0.001
+      },
+      "rates_ci": {
+        "agreement": [
+          0.1916,
+          0.2426
+        ],
+        "threshold_deadlock": [
+          0.0,
+          0.0038
+        ],
+        "stochastic_withdraw": [
+          0.7564,
+          0.8074
+        ],
+        "timeout": [
+          0.0002,
+          0.0056
+        ]
+      },
+      "mean_turns": 20.742,
+      "median_turns": 19.0,
+      "mean_final_gap": 8.11138,
+      "threshold_cause_by_role": {},
+      "threshold_cause_by_context": {},
+      "action_overrides": {},
+      "hc_harden_directness_multiplier": 0.175,
+      "lc_harden_directness_multiplier": 0.175
+    },
+    "hardening_residual|equalized_0.175|mode=communication_only|HC-HC|med=0": {
+      "analysis": "hardening_residual",
+      "setting": "equalized_0.175",
+      "profile_mode": "communication_only",
+      "claimant_context": "HC",
+      "grantor_context": "HC",
+      "mediator": false,
+      "n": 1000,
+      "seed_range": [
+        46000000,
+        46000999
+      ],
+      "communication_tolerance": 0.2,
+      "outcomes": {
+        "agreement": 580,
+        "threshold_deadlock": 1,
+        "stochastic_withdraw": 419,
+        "timeout": 0
+      },
+      "rates": {
+        "agreement": 0.58,
+        "threshold_deadlock": 0.001,
+        "stochastic_withdraw": 0.419,
+        "timeout": 0.0
+      },
+      "rates_ci": {
+        "agreement": [
+          0.5492,
+          0.6102
+        ],
+        "threshold_deadlock": [
+          0.0002,
+          0.0056
+        ],
+        "stochastic_withdraw": [
+          0.3888,
+          0.4498
+        ],
+        "timeout": [
+          0.0,
+          0.0038
+        ]
+      },
+      "mean_turns": 19.076,
+      "median_turns": 20.0,
+      "mean_final_gap": 5.98747,
+      "threshold_cause_by_role": {
+        "grantor": 1
+      },
+      "threshold_cause_by_context": {
+        "HC": 1
+      },
+      "action_overrides": {},
+      "hc_harden_directness_multiplier": 0.175,
+      "lc_harden_directness_multiplier": 0.175
+    },
+    "hardening_residual|equalized_0.175|mode=communication_only|HC-HC|med=1": {
+      "analysis": "hardening_residual",
+      "setting": "equalized_0.175",
+      "profile_mode": "communication_only",
+      "claimant_context": "HC",
+      "grantor_context": "HC",
+      "mediator": true,
+      "n": 1000,
+      "seed_range": [
+        46000000,
+        46000999
+      ],
+      "communication_tolerance": 0.2,
+      "outcomes": {
+        "agreement": 581,
+        "threshold_deadlock": 0,
+        "stochastic_withdraw": 419,
+        "timeout": 0
+      },
+      "rates": {
+        "agreement": 0.581,
+        "threshold_deadlock": 0.0,
+        "stochastic_withdraw": 0.419,
+        "timeout": 0.0
+      },
+      "rates_ci": {
+        "agreement": [
+          0.5502,
+          0.6112
+        ],
+        "threshold_deadlock": [
+          0.0,
+          0.0038
+        ],
+        "stochastic_withdraw": [
+          0.3888,
+          0.4498
+        ],
+        "timeout": [
+          0.0,
+          0.0038
+        ]
+      },
+      "mean_turns": 19.059,
+      "median_turns": 20.0,
+      "mean_final_gap": 5.98392,
+      "threshold_cause_by_role": {},
+      "threshold_cause_by_context": {},
+      "action_overrides": {},
+      "hc_harden_directness_multiplier": 0.175,
+      "lc_harden_directness_multiplier": 0.175
+    },
+    "hardening_residual|equalized_0.175|mode=communication_only|LC-LC|med=0": {
+      "analysis": "hardening_residual",
+      "setting": "equalized_0.175",
+      "profile_mode": "communication_only",
+      "claimant_context": "LC",
+      "grantor_context": "LC",
+      "mediator": false,
+      "n": 1000,
+      "seed_range": [
+        46000000,
+        46000999
+      ],
+      "communication_tolerance": 0.2,
+      "outcomes": {
+        "agreement": 581,
+        "threshold_deadlock": 1,
+        "stochastic_withdraw": 418,
+        "timeout": 0
+      },
+      "rates": {
+        "agreement": 0.581,
+        "threshold_deadlock": 0.001,
+        "stochastic_withdraw": 0.418,
+        "timeout": 0.0
+      },
+      "rates_ci": {
+        "agreement": [
+          0.5502,
+          0.6112
+        ],
+        "threshold_deadlock": [
+          0.0002,
+          0.0056
+        ],
+        "stochastic_withdraw": [
+          0.3878,
+          0.4488
+        ],
+        "timeout": [
+          0.0,
+          0.0038
+        ]
+      },
+      "mean_turns": 19.076,
+      "median_turns": 20.0,
+      "mean_final_gap": 5.98832,
+      "threshold_cause_by_role": {
+        "claimant": 1
+      },
+      "threshold_cause_by_context": {
+        "LC": 1
+      },
+      "action_overrides": {},
+      "hc_harden_directness_multiplier": 0.175,
+      "lc_harden_directness_multiplier": 0.175
+    },
+    "hardening_residual|equalized_0.175|mode=communication_only|LC-LC|med=1": {
+      "analysis": "hardening_residual",
+      "setting": "equalized_0.175",
+      "profile_mode": "communication_only",
+      "claimant_context": "LC",
+      "grantor_context": "LC",
+      "mediator": true,
+      "n": 1000,
+      "seed_range": [
+        46000000,
+        46000999
+      ],
+      "communication_tolerance": 0.2,
+      "outcomes": {
+        "agreement": 581,
+        "threshold_deadlock": 0,
+        "stochastic_withdraw": 419,
+        "timeout": 0
+      },
+      "rates": {
+        "agreement": 0.581,
+        "threshold_deadlock": 0.0,
+        "stochastic_withdraw": 0.419,
+        "timeout": 0.0
+      },
+      "rates_ci": {
+        "agreement": [
+          0.5502,
+          0.6112
+        ],
+        "threshold_deadlock": [
+          0.0,
+          0.0038
+        ],
+        "stochastic_withdraw": [
+          0.3888,
+          0.4498
+        ],
+        "timeout": [
+          0.0,
+          0.0038
+        ]
+      },
+      "mean_turns": 19.059,
+      "median_turns": 20.0,
+      "mean_final_gap": 5.98392,
+      "threshold_cause_by_role": {},
+      "threshold_cause_by_context": {},
+      "action_overrides": {},
+      "hc_harden_directness_multiplier": 0.175,
+      "lc_harden_directness_multiplier": 0.175
+    }
+  }
+}
